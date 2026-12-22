@@ -1,4 +1,4 @@
-package com.bharath.SpringSecurity;
+package com.bharath.SpringSecurity.model;
 
 public class Student {
 

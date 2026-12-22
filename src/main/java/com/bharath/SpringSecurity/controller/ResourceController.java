@@ -1,4 +1,4 @@
-package com.bharath.SpringSecurity;
+package com.bharath.SpringSecurity.controller;
 
 import jakarta.servlet.http.HttpServletRequest;
 import org.springframework.web.bind.annotation.GetMapping;
